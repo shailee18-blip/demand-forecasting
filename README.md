@@ -75,7 +75,3 @@ The browser dashboard updates forecasts, model diagnostics, and inventory tables
 ![Dark glass dashboard with all model inputs ranked by their share of split gain](reports/figures/dashboard_drivers.jpg)
 
 ![Dark inventory view with forecast demand, recommended stock, and shortage rankings](reports/figures/dashboard_inventory.jpg)
-
-## Contributor
-
-[@shailee18-blip](https://github.com/shailee18-blip)
