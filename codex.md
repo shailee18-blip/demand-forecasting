@@ -32,6 +32,8 @@ Forecast 90 days of daily unit sales for each store-item pair and evaluate the t
 
 - 2026-12-11 · Restyled both dashboard themes with glass surfaces and bundled Manrope. Moved the four views into top navigation, removed the Plotly toolbar and zoom, refined filter cursor behavior, and captured updated screenshots. Reworked the README to present measured results and credit GitHub contributor shailee18-blip.
 
+- 2026-12-11 · Replaced the Streamlit screen with a browser dashboard backed by the existing forecast artifacts. Filters update the charts and tables in place. Added chart drill-downs, group-specific colors in both themes, square graph surfaces, and browser-verified navigation and export links.
+
 ## 4. Work Completed
 
 - [x] Created the project directories, `codex.md`, `requirements.txt`, and `.gitignore`. Installed the pinned environment in `.venv/`.

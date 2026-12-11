@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demand Forecast & Inventory</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script src="/plotly.js" defer></script>
+  <script src="/dashboard.js" defer></script>
+</head>
+<body>
+  <header class="shell topbar">
+    <a class="brand" href="#demand"><span class="brand-mark" aria-hidden="true">▥</span> Demand Forecast & Inventory</a>
+    <nav aria-label="Dashboard views">
+      <a href="#demand">Demand overview</a>
+      <a href="#drivers">Forecast drivers</a>
+      <a href="#models">Model performance</a>
+      <a href="#inventory">Inventory planning</a>
+    </nav>
+    <button class="theme" type="button" id="theme" aria-pressed="false">Dark theme</button>
+  </header>
+  <main class="shell">
+    <section class="heading" aria-labelledby="title">
+      <div>
+        <p class="period" id="period"></p>
+        <h1 id="title">Demand overview</h1>
+        <p class="description" id="description"></p>
+      </div>
+      <div class="filters" aria-label="Dashboard filters">
+        <div class="filter"><label for="store">Store</label><select id="store" disabled><option value="0">All stores</option></select></div>
+        <div class="filter"><label for="item">Item</label><select id="item" disabled><option value="0">All items</option></select></div>
+      </div>
+    </section>
+    <p id="status" role="status" class="status">Loading forecast data…</p>
+    <div id="view" aria-busy="true"></div>
+  </main>
+  <noscript><p class="shell">This dashboard needs JavaScript to display forecasts and respond to filters.</p></noscript>
+</body>
+</html>

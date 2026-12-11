@@ -68,7 +68,7 @@ These results come from a retrospective simulation that assumes one-day replenis
 
 ## Dashboard
 
-Four linked views show network and pair-level demand, model drivers, backtest diagnostics, and inventory recommendations. Store and item filters carry across the views. The inventory view exports the filtered daily stock plan as CSV.
+The browser dashboard updates forecasts, model diagnostics, and inventory tables in place when the store or item changes. Selecting a ranking bar drills into that group. The light and dark palettes distinguish actuals, forecasts, baselines, and table groups. The inventory view exports the selected stock plan as CSV.
 
 ![Light glass dashboard with the demand outlook, business KPIs, and store ranking](reports/figures/dashboard_outlook.jpg)
 
